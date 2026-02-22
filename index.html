@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Calculadora Simples</title>
+</head>
+<body>
+    
+    <div>
+        <input class="entradaCaracter" disabled>
+                                    <!-- botão AC recebe função limpar input -->
+        <button class="button-cinza" onclick="limparInput()">AC</button>
+                                    <!-- botão +/- recebe função de inverter sinal -->
+        <button class="button-cinza" onclick="inverter()">+/-</button>
+        
+<!-- os demais botão recebe a função clickButton com os caracteres passado dentro da parametro para retornar o caracter desejado!! -->
+        <button class="buttuon-blue" onclick="clickButton('/')">/</button>
+        <button class="buttuon-blue" onclick="clickButton('*')">*</button>
+        <button class="button-black" onclick="clickButton('9')">9</button>
+        <button class="button-black" onclick="clickButton('8')">8</button>
+        <button class="button-black" onclick="clickButton('7')">7</button>
+        <button class="buttuon-blue" onclick="clickButton('-')">-</button>
+        <button class="button-black" onclick="clickButton('6')">6</button>
+        <button class="button-black" onclick="clickButton('5')">5</button>
+        <button class="button-black" onclick="clickButton('4')">4</button>
+        <button class="buttuon-blue" onclick="clickButton('+')">+</button>
+        <button class="button-black" onclick="clickButton('3')">3</button>
+        <button class="button-black" onclick="clickButton('2')">2</button>
+        <button class="button-black" onclick="clickButton('1')">1</button>
+                                            <!-- botão de igualdade recebe função de calcular -->
+        <button class="buttuon-blue igualdade" onclick="calcular()">=</button>
+        <button class="button-black zero" onclick="clickButton('0')">0</button>
+        <button class="button-black" onclick="clickButton('.')">.</button>
+       
+    </div>
+<script src="./js/script.js"></script>
+</body>
+</html>
